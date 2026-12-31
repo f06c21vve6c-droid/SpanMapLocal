@@ -34,7 +34,7 @@ On Windows PowerShell, use `$root = (Resolve-Path .\examples\demo).Path` and pas
 python -B -m unittest discover -s tests -v
 ```
 
-The tests construct temporary synthetic projects to exercise isolated indices, stale fingerprints, bounded output, path safety, malformed input, and structural/lexical queries. The proposed CI workflow runs Linux and Windows on Python 3.10 and 3.12; it has not yet run on GitHub Actions.
+The tests construct temporary synthetic projects to exercise isolated indices, stale fingerprints, bounded output, path safety, malformed input, and structural/lexical queries. The CI workflow runs Linux and Windows on Python 3.10 and 3.12. All four configurations passed the initial cross-platform validation after canonicalizing the synthetic fixture paths. See Actions for current test results.
 
 ## Project status
 
