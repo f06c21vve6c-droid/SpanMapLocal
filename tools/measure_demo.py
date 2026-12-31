@@ -11,7 +11,7 @@ def run(root, *args):
     return subprocess.check_output([sys.executable, '-B', str(SCRIPT), '--root', str(root), *args])
 
 with tempfile.TemporaryDirectory() as temp:
-    root = Path(temp) / 'fictional_project'
+    root = Path(temp).resolve() / 'fictional_project'
     src = root / 'src'
     src.mkdir(parents=True)
     for i in range(20):

@@ -14,7 +14,7 @@ import knowledge as km
 class IsolationTests(unittest.TestCase):
     def setUp(self):
         self.temp=tempfile.TemporaryDirectory()
-        self.base=Path(self.temp.name)
+        self.base=Path(self.temp.name).resolve()
         self.left=self.project("alpha")
         self.right=self.project("beta")
     def tearDown(self):

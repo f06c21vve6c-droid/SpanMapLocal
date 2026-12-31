@@ -12,7 +12,7 @@ import knowledge as km
 class KnowledgeTests(unittest.TestCase):
     def setUp(self):
         self.temp = tempfile.TemporaryDirectory()
-        self.base = Path(self.temp.name)
+        self.base = Path(self.temp.name).resolve()
         self.root = self.base / "source"
         self.scripts = self.root / "demo-package/scripts"
         self.scripts.mkdir(parents=True)
